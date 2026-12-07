@@ -1,0 +1,62 @@
+body {
+    background-color: #f8fafc;
+    font-family: Arial, sans-serif;
+}
+
+.img {
+    display: block;
+    width: 50%;
+    margin: 20px auto;
+}
+
+.tabletime {
+    background-color: #ffffff;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabletime caption {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.tabletime tr th,
+.tabletime tr td {
+    width: 145px;
+    height: 36px;
+    border: 1px solid #94a3b8;
+}
+
+.free-slot {
+    background-color: #e8f3ee;
+    color: #2f5e4e;
+    font-weight: bold;
+}
+
+.course {
+    background-color: #ffffff;
+    border-collapse: collapse;
+}
+
+.course tr th {
+    height: 32px;
+    border: 1px solid #94a3b8;
+}
+
+.course tr td {
+    height: 30px;
+    border: 1px solid #94a3b8;
+}
+
+.course tr td:nth-child(1) {
+    width: 100px;
+}
+
+.course tr td:nth-child(2) {
+    width: 220px;
+}
+
+.course tr td:nth-child(3) {
+    width: 380px;
+}

@@ -12,7 +12,7 @@ Create a Django-admin Interface.
 Create an App inside the Django project.
 
 ### STEP 2
-Create a static folder uder the created App and insert HTML code.
+Create a static folder under the created App and insert HTML code.
 
 ### STEP 3
 Create a simple table using ```<table>``` tag in html with the relevant attributes.
